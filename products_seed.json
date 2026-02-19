@@ -1,0 +1,21 @@
+[
+  {"name":"Sapi Bali 300 kg","weight":300,"price":"Rp 21.000.000","image":"/images/sapi1.png","type":"Sapi Bali"},
+  {"name":"Sapi Bali 350 kg","weight":350,"price":"Rp 24.500.000","image":"/images/sapi1.png","type":"Sapi Bali"},
+  {"name":"Sapi Bali 400 kg","weight":400,"price":"Rp 28.000.000","image":"/images/sapi1.png","type":"Sapi Bali"},
+  {"name":"Sapi Bali 450 kg","weight":450,"price":"Rp 31.500.000","image":"/images/sapi1.png","type":"Sapi Bali"},
+  {"name":"Sapi Bali Premium 500 kg Up","weight":500,"price":"Special Price List","image":"/images/sapi1.png","type":"Sapi Bali"},
+  {"name":"Sapi Madura 300 kg","weight":300,"price":"Rp 21.000.000","image":"/images/sapi1.png","type":"Sapi Madura"},
+  {"name":"Sapi Madura 350 kg","weight":350,"price":"Rp 24.500.000","image":"/images/sapi1.png","type":"Sapi Madura"},
+  {"name":"Sapi Madura 400 kg","weight":400,"price":"Rp 28.000.000","image":"/images/sapi1.png","type":"Sapi Madura"},
+  {"name":"Sapi Madura 450 kg","weight":450,"price":"Rp 31.500.000","image":"/images/sapi1.png","type":"Sapi Madura"},
+  {"name":"Sapi Madura 500 kg","weight":500,"price":"Rp 35.000.000","image":"/images/sapi1.png","type":"Sapi Madura"},
+  {"name":"Sapi Limo/Simental 300 kg","weight":300,"price":"Rp 21.000.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 350 kg","weight":350,"price":"Rp 24.500.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 400 kg","weight":400,"price":"Rp 28.000.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 450 kg","weight":450,"price":"Rp 31.500.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 500 kg","weight":500,"price":"Rp 35.000.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 550 kg","weight":550,"price":"Rp 38.500.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 600 kg","weight":600,"price":"Rp 42.000.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 650 kg","weight":650,"price":"Rp 45.500.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"},
+  {"name":"Sapi Limo/Simental 700 kg","weight":700,"price":"Rp 49.000.000","image":"/images/sapi1.png","type":"Sapi Limosin / Simental"}
+]

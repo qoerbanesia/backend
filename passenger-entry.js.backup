@@ -1,0 +1,11 @@
+console.log('[Passenger] Loading from dist/passenger.js');
+
+try {
+    const app = require('./dist/passenger.js');
+    module.exports = app.default || app;
+    console.log('[Passenger] Application exported successfully');
+} catch (error) {
+    console.error('[Passenger] Load error:', error.message);
+    console.error('[Passenger] Stack:', error.stack);
+    process.exit(1);
+}

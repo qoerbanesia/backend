@@ -1,0 +1,11 @@
+PassengerEnabled On
+PassengerAppRoot "/home/qoey2831/apps/qoerbanesia"
+PassengerBaseURI "/"
+PassengerNodejs "/home/qoey2831/nodevenv/apps/qoerbanesia/18/bin/node"
+PassengerAppType node
+PassengerStartupFile passenger_entry.js
+
+# Content Security Policy untuk fix manifest error
+<IfModule mod_headers.c>
+    Header set Content-Security-Policy "default-src 'self'; manifest-src 'self' data:; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:;"
+</IfModule>

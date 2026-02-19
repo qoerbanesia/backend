@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Panduan Lengkap Qurban untuk Pemula",
+    "content": "<p>Qurban adalah ibadah yang dilakukan untuk mendekatkan diri kepada Allah SWT. Berikut panduan lengkap untuk pemula...</p>",
+    "category": "Panduan",
+    "imageUrl": "/images/artikel1.jpg",
+    "author": "Admin",
+    "isDraft": false,
+    "searchDescription": "Panduan lengkap untuk melaksanakan ibadah qurban bagi pemula"
+  },
+  {
+    "title": "Tips Memilih Hewan Qurban yang Sehat",
+    "content": "<p>Memilih hewan qurban yang sehat sangat penting untuk memastikan ibadah kita diterima. Berikut tips memilih hewan qurban...</p>",
+    "category": "Tips",
+    "imageUrl": "/images/artikel2.jpg",
+    "author": "Admin",
+    "isDraft": false,
+    "searchDescription": "Tips dan cara memilih hewan qurban yang sehat dan berkualitas"
+  },
+  {
+    "title": "Syarat Sah Hewan Qurban Menurut Islam",
+    "content": "<p>Ada beberapa syarat yang harus dipenuhi agar hewan qurban sah menurut syariat Islam. Berikut penjelasannya...</p>",
+    "category": "Syariat",
+    "imageUrl": "/images/artikel3.jpg",
+    "author": "Admin",
+    "isDraft": false,
+    "searchDescription": "Penjelasan lengkap tentang syarat sah hewan qurban dalam Islam"
+  }
+]
